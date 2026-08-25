@@ -20,4 +20,17 @@ losing anything.
 Get-FileHash .\Althaeion-Windows.zip -Algorithm SHA256
 ```
 
-Current release: `c785a725ef53ba73baf94d08e54d620795d1c6c950a686327259d1f069693376`
+Compare it with the fingerprint published in the notes of the release you
+downloaded — every release carries its own, on
+[the releases page](https://github.com/orchids285-sketch/althaeion-desktop/releases/latest).
+
+A single fingerprint written here would be wrong the moment a new version shipped,
+and a checksum that does not match tells you the file has been tampered with. It
+lived here until 2026-08-25 and was four releases out of date.
+
+## Open source
+
+Althaeion runs several open-source programs on your machine — Billix, Kanwas,
+Avnac, Docmost, Mike and Onlook. `NOTICE.txt`, at the root of the extracted folder,
+names each one, its licence, and where to get its source. For most of them the
+complete source travels inside the download, under `apps/`.
